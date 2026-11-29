@@ -5,7 +5,7 @@
     "move:BZ=F:down": "2026-11-24T03:04+00:00",
     "scenario:iran": "2026-11-27T17:37+00:00",
     "scenario:russia": "2026-11-27T17:37+00:00",
-    "scenario:tariffs": "2026-11-26T16:48+00:00",
+    "scenario:tariffs": "2026-11-29T17:46+00:00",
     "move:TTF=F:down": "2026-11-03T13:03+00:00",
     "scenario:fed": "2026-11-26T16:48+00:00",
     "move:GC=F:up": "2026-11-29T07:21+00:00",
@@ -17,7 +17,7 @@
     "warn:spx_trend": "2026-11-28T00:15+00:00",
     "move:HG=F:down": "2026-11-25T16:02+00:00",
     "warn:spx_dd": "2026-11-20T22:39+00:00",
-    "scenario:opec": "2026-11-26T15:46+00:00",
+    "scenario:opec": "2026-11-29T17:46+00:00",
     "move:HG=F:up": "2026-11-29T07:21+00:00",
     "move:ZW=F:up": "2026-11-28T00:15+00:00"
   },
@@ -366,6 +366,16 @@
       "time": "2026-11-29T07:21+00:00",
       "kind": "macro",
       "title": "Kupfer +5.0% an einem Tag"
+    },
+    {
+      "time": "2026-11-29T17:46+00:00",
+      "kind": "macro",
+      "title": "Szenario: Handelskonflikt / Zölle"
+    },
+    {
+      "time": "2026-11-29T17:46+00:00",
+      "kind": "macro",
+      "title": "Szenario: OPEC-Förderentscheidung"
     }
   ]
 }
