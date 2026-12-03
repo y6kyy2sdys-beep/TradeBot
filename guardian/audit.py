@@ -23,7 +23,7 @@ SECRET_PATTERNS = [
     r"sk-ant-[A-Za-z0-9_\-]{10,}", r"sk-[A-Za-z0-9]{20,}",
     r"xox[abprs]-[A-Za-z0-9\-]{10,}", r"AKIA[0-9A-Z]{16}",
     r"\b\d{8,10}:[A-Za-z0-9_\-]{30,}\b",                      # Telegram-Bot-Token
-    r"(?i)(bearer|token|authorization)[\"'=:\s]+[A-Za-z0-9_\-\.]{16,}",
+    r"(?i:bearer|token|authorization)[\"'=:\s]+[A-Za-z0-9_\-\.]{16,}",
     r"\b[0-9a-fA-F]{48,}\b",                                  # lange Hex-Geheimnisse (Commit-SHAs mit 40 Zeichen bleiben lesbar)
     r"AIza[0-9A-Za-z_\-]{30,}",                               # Google-/YouTube-API-Schlüssel
 ]
