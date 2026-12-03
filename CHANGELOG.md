@@ -6,6 +6,7 @@
   PostToolUse-Audit `audit.py` (JSONL, Zugangsdaten maskiert), Vorlage `managed-settings.template.json` (Regeln, Hooks, Sandbox),
   `install.sh`/`uninstall.sh` (nur durch den Eigentümer mit sudo), README mit Wirksamkeitstests.
 - Neu `tests/test_guardian.py`: über 70 Befehlsbeispiele, Hook-Ein-/Ausgabe, Fail-closed, Maskierung – 9 Tests, lokal grün (gesamt 35).
+  Erster Actions-Lauf scheiterte (Regex-Flag mitten im Muster, nur Python 3.12) → korrigiert; Lauf 47079428016 grün (35 + 23).
 - Ausstehend: Installation durch den Eigentümer, danach Wirksamkeitstests 1–9 laut guardian/README.md.
 
 ## [GitHub/lokal] – 03.12.2026 – WAYNE GUARDIAN G1 + G3
