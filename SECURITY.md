@@ -50,5 +50,12 @@ Empfehlung: fein-granulares Token, nur dieses Repository, nur „Actions: Read a
 - `YT_API_KEY` nur als GitHub-Secret; der Bot schreibt ihn nie in Datei, Ausgabe oder Fehlermeldung (Test vorhanden).
 - Empfehlung für den Schlüssel: in der Google Cloud auf „YouTube Data API v3“ beschränken (API-Einschränkung), kein Abrechnungskonto nötig.
 
+### WAYNE GUARDIAN G1 – Repository-Schutz (03.12.2026)
+- Rulesets `guardian-master` (master) und `guardian-branches` (alfred-dev, backup/**): Löschen und Force-Push serverseitig verboten, ohne Ausnahmen.
+- GitHub Actions: nur GitHub-eigene Actions erlaubt, Pinning per Commit-SHA erzwungen. Dependabot-Sicherheitswarnungen aktiviert.
+- Geprüft: Pages-Build und Testlauf unter den neuen Regeln erfolgreich; wirksame Regeln je Branch über die API bestätigt.
+- Lokale Claude-Code-Berechtigungen (nicht im Repository) bereinigt: feste Nachfragen und Sperren für sicherheitskritische Befehle.
+  Der vollständige Prüfbericht P0.1 wird bewusst nicht veröffentlicht. Weitere Stufen (G2–G7) folgen nur nach Freigabe.
+
 ## Meldewege
 Sicherheitsprobleme bitte nicht als öffentliches Issue melden, sondern direkt an den Eigentümer.

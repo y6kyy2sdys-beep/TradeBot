@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [GitHub/lokal] – 03.12.2026 – WAYNE GUARDIAN G1 + G3
+- G1 mit Freigabe: Rulesets gegen Löschen/Force-Push für master, alfred-dev, backup/**; Actions nur GitHub-eigene mit SHA-Pflicht; Dependabot-Warnungen an.
+  Pages-Build (47072977483) und Testlauf (47072983328) danach erfolgreich. Sicherung der vorherigen Einstellungen außerhalb des Repositorys.
+- G3: lokale Berechtigungsliste von ca. 75 Einzelregeln auf 43 Erlaubnisse, 23 Nachfragen, 32 Sperren umgestellt (Datei nicht im Repository).
+  Probe: Force-Push-Trockenlauf wird gesperrt.
+- Ausstehend: echte Force-Push-Probe gegen GitHub (Stufe G7), Beobachtung der nächsten Bot-Pushes.
+
 ## [master] – 28.11.2026 – Tests in Actions live
 - master (3 Bot-Datencommits) in `alfred-dev` zusammengeführt (`ba57a69`), danach Fast-Forward `76b1dd3..ba57a69` mit Freigabe; Sicherung `backup/master-vor-tests` (`76b1dd3`); kein Force-Push.
 - Erster Testlauf auf master (46177653096) grün: 26 Python-, 23 JS-Tests, Syntaxprüfung ok. Am Dashboard ändert sich nichts.
