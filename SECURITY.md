@@ -57,5 +57,9 @@ Empfehlung: fein-granulares Token, nur dieses Repository, nur „Actions: Read a
 - Lokale Claude-Code-Berechtigungen (nicht im Repository) bereinigt: feste Nachfragen und Sperren für sicherheitskritische Befehle.
   Der vollständige Prüfbericht P0.1 wird bewusst nicht veröffentlicht. Weitere Stufen (G2–G7) folgen nur nach Freigabe.
 
+### WAYNE GUARDIAN G4 – lokale Durchsetzung (vorbereitet 03.12.2026)
+- Wächter-Hook, Audit-Protokoll und Sandbox-Konfiguration in `guardian/`; Installation root-eigen durch den Eigentümer.
+  Erst nach der Installation technisch wirksam – bis dahin gelten nur G1 (GitHub) und G3 (lokale Regeln).
+
 ## Meldewege
 Sicherheitsprobleme bitte nicht als öffentliches Issue melden, sondern direkt an den Eigentümer.

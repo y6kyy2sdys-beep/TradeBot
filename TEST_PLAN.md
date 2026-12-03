@@ -12,6 +12,8 @@
 ## Geplante Test-Ebenen
 | Ebene | Werkzeug (Vorschlag) | Läuft wo | Status |
 |---|---|---|---|
+| WAYNE GUARDIAN Wächter/Audit (Entscheidungen, Maskierung) | `unittest` (`tests/test_guardian.py`), Befehle werden nicht ausgeführt | GitHub Actions + lokal | aktiv seit 03.12.2026 |
+| WAYNE GUARDIAN Wirksamkeit nach Installation (Sandbox, Hooks, Subagent, Audit) | Tests 1–9 in `guardian/README.md` | lokal | ausstehend (Installation) |
 | Python-Berechnungen (Indikatoren, Backtest, Depot-Schlüssel) | `unittest` (Standardbibliothek, keine Installation) | GitHub Actions bei Code-Änderungen (`tests.yml`) | aktiv seit 28.11.2026 |
 | Seite lädt ohne JS-Fehler, alle Blöcke rendern | Playwright (Python oder Node) mit lokalen Beispieldaten | Actions / lokal | ausstehend |
 | Globus: Drehen, Zoom, Klick auf Land/Flugzeug, Infofenster, Esc | Playwright | lokal / Actions | ausstehend |

@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## [alfred-dev] – 03.12.2026 – WAYNE GUARDIAN G4 vorbereitet (nicht installiert)
+- Neu `guardian/`: PreToolUse-Wächter `pretool.py` (Sperre/Rückfrage für Force-Push, master-Push, Zugangsdaten, Secrets,
+  Sicherheits-API, Installationen, Steuerdateien; prüft auch -c-Code, Heredocs und Skriptdateien; fail closed),
+  PostToolUse-Audit `audit.py` (JSONL, Zugangsdaten maskiert), Vorlage `managed-settings.template.json` (Regeln, Hooks, Sandbox),
+  `install.sh`/`uninstall.sh` (nur durch den Eigentümer mit sudo), README mit Wirksamkeitstests.
+- Neu `tests/test_guardian.py`: über 70 Befehlsbeispiele, Hook-Ein-/Ausgabe, Fail-closed, Maskierung – 9 Tests, lokal grün (gesamt 35).
+- Ausstehend: Installation durch den Eigentümer, danach Wirksamkeitstests 1–9 laut guardian/README.md.
+
 ## [GitHub/lokal] – 03.12.2026 – WAYNE GUARDIAN G1 + G3
 - G1 mit Freigabe: Rulesets gegen Löschen/Force-Push für master, alfred-dev, backup/**; Actions nur GitHub-eigene mit SHA-Pflicht; Dependabot-Warnungen an.
   Pages-Build (47072977483) und Testlauf (47072983328) danach erfolgreich. Sicherung der vorherigen Einstellungen außerhalb des Repositorys.

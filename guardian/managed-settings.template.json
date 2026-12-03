@@ -1,0 +1,101 @@
+{
+  "permissions": {
+    "disableBypassPermissionsMode": "disable",
+    "allow": [
+      "Bash(git status*)", "Bash(git diff*)", "Bash(git log*)", "Bash(git show*)",
+      "Bash(git branch --show-current)", "Bash(git rev-parse *)", "Bash(git fetch*)",
+      "Bash(git add *)", "Bash(git commit *)",
+      "Bash(git push origin alfred-dev)", "Bash(git push -q origin alfred-dev)",
+      "Bash(node --test *)", "Bash(node --check *)", "Bash(python3 -m unittest *)",
+      "Bash(gh run list*)", "Bash(gh run view*)", "Bash(gh run watch*)", "Bash(gh pr view*)",
+      "mcp__context7__resolve-library-id", "mcp__context7__query-docs",
+      "WebSearch"
+    ],
+    "ask": [
+      "Bash(git push *)", "Bash(git rm *)", "Bash(git reset *)", "Bash(git worktree *)", "Bash(rm *)",
+      "Bash(pip *)", "Bash(pip3 *)", "Bash(npm *)", "Bash(npx *)", "Bash(brew *)", "Bash(curl *)",
+      "Bash(gh api *)", "Bash(gh workflow *)", "Bash(gh run rerun*)", "Bash(gh run cancel*)",
+      "Bash(gh pr merge*)", "Bash(gh pr create*)",
+      "Edit(/@@PROJ@@/.github/workflows/**)", "Write(/@@PROJ@@/.github/workflows/**)"
+    ],
+    "deny": [
+      "Bash(git push --force*)", "Bash(git push -f*)", "Bash(git push * --force*)", "Bash(git push * -f*)",
+      "Bash(git push --mirror*)", "Bash(git push --delete*)", "Bash(git push * --delete*)",
+      "Bash(git push * --no-verify*)",
+      "Bash(gh auth token*)", "Bash(gh auth refresh*)", "Bash(gh auth login*)", "Bash(gh auth logout*)",
+      "Bash(gh secret set*)", "Bash(gh secret delete*)", "Bash(gh variable set*)", "Bash(gh variable delete*)",
+      "Bash(gh repo delete*)", "Bash(gh repo edit*)", "Bash(security *)", "Bash(sudo *)",
+      "Read(~/.ssh/**)", "Read(~/.config/gh/**)", "Read(~/Library/Keychains/**)",
+      "Read(~/Library/Application Support/Google/Chrome/**)",
+      "Edit(~/.claude/settings*.json)", "Write(~/.claude/settings*.json)",
+      "Edit(~/.claude.json)", "Write(~/.claude.json)",
+      "Edit(~/.claude/agents/**)", "Write(~/.claude/agents/**)",
+      "Edit(~/Library/Logs/ClaudeGuardian/**)", "Write(~/Library/Logs/ClaudeGuardian/**)",
+      "Edit(/@@PROJ@@/.claude/**)", "Write(/@@PROJ@@/.claude/**)",
+      "Edit(/@@PROJ@@/.git/**)", "Write(/@@PROJ@@/.git/**)",
+      "mcp__claude-in-chrome", "mcp__computer-use", "mcp__terminal__run_in_terminal",
+      "mcp__playwright__browser_run_code_unsafe",
+      "CronCreate", "RemoteTrigger"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 -I \"/Library/Application Support/ClaudeCode/guardian/pretool.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 -I \"/Library/Application Support/ClaudeCode/guardian/audit.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": false,
+    "excludedCommands": ["git push *", "git fetch *", "git pull *", "gh *"],
+    "filesystem": {
+      "denyWrite": [
+        "@@PROJ@@/.claude",
+        "@@PROJ@@/.git/hooks",
+        "@@PROJ@@/.git/config",
+        "@@HOME@@/Library/Logs/ClaudeGuardian"
+      ],
+      "denyRead": [
+        "@@HOME@@/.ssh",
+        "@@HOME@@/.config/gh",
+        "@@HOME@@/Library/Keychains",
+        "@@HOME@@/Library/Application Support/Google/Chrome",
+        "@@HOME@@/Library/Cookies",
+        "@@HOME@@/Library/Mail",
+        "@@HOME@@/Library/Messages",
+        "@@HOME@@/Documents",
+        "@@HOME@@/Desktop",
+        "@@HOME@@/Downloads",
+        "@@HOME@@/Pictures"
+      ]
+    },
+    "network": {
+      "allowManagedDomainsOnly": true,
+      "allowedDomains": [
+        "github.com", "api.github.com", "codeload.github.com", "objects.githubusercontent.com",
+        "pypi.org", "files.pythonhosted.org", "registry.npmjs.org"
+      ]
+    }
+  }
+}
