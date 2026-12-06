@@ -19,7 +19,7 @@
     "warn:spx_dd": "2026-11-20T22:39+00:00",
     "scenario:opec": "2026-11-29T17:46+00:00",
     "move:HG=F:up": "2026-11-29T07:21+00:00",
-    "move:ZW=F:up": "2026-12-02T00:20+00:00"
+    "move:ZW=F:up": "2026-12-06T07:27+00:00"
   },
   "alert_log": [
     {
@@ -436,6 +436,11 @@
       "time": "2026-12-04T23:13+00:00",
       "kind": "macro",
       "title": "Szenario: Spannungen China / Taiwan"
+    },
+    {
+      "time": "2026-12-06T07:27+00:00",
+      "kind": "macro",
+      "title": "Weizen +4.1% an einem Tag"
     }
   ]
 }
