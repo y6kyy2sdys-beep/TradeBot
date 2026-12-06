@@ -3,11 +3,11 @@
   "closed": [],
   "alerts": {
     "move:BZ=F:down": "2026-12-02T00:20+00:00",
-    "scenario:iran": "2026-12-03T21:02+00:00",
-    "scenario:russia": "2026-12-03T21:02+00:00",
+    "scenario:iran": "2026-12-06T23:38+00:00",
+    "scenario:russia": "2026-12-06T23:38+00:00",
     "scenario:tariffs": "2026-12-06T17:51+00:00",
     "move:TTF=F:down": "2026-11-03T13:03+00:00",
-    "scenario:fed": "2026-12-03T21:02+00:00",
+    "scenario:fed": "2026-12-06T23:38+00:00",
     "move:GC=F:up": "2026-11-29T07:21+00:00",
     "scenario:taiwan": "2026-12-04T23:13+00:00",
     "warn:vix": "2026-11-22T23:35+00:00",
@@ -446,6 +446,21 @@
       "time": "2026-12-06T17:51+00:00",
       "kind": "macro",
       "title": "Szenario: Handelskonflikt / Zölle"
+    },
+    {
+      "time": "2026-12-06T23:38+00:00",
+      "kind": "macro",
+      "title": "Szenario: Eskalation Nahost / Iran"
+    },
+    {
+      "time": "2026-12-06T23:38+00:00",
+      "kind": "macro",
+      "title": "Szenario: Russland / Ukraine / NATO"
+    },
+    {
+      "time": "2026-12-06T23:38+00:00",
+      "kind": "macro",
+      "title": "Szenario: Zinsentscheid / Notenbank"
     }
   ]
 }
