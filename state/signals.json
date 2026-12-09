@@ -5,7 +5,7 @@
     "move:BZ=F:down": "2026-12-02T00:20+00:00",
     "scenario:iran": "2026-12-06T23:38+00:00",
     "scenario:russia": "2026-12-06T23:38+00:00",
-    "scenario:tariffs": "2026-12-06T17:51+00:00",
+    "scenario:tariffs": "2026-12-09T19:26+00:00",
     "move:TTF=F:down": "2026-11-03T13:03+00:00",
     "scenario:fed": "2026-12-06T23:38+00:00",
     "move:GC=F:up": "2026-11-29T07:21+00:00",
@@ -472,6 +472,11 @@
       "time": "2026-12-09T02:09+00:00",
       "kind": "macro",
       "title": "Weizen +4.6% an einem Tag"
+    },
+    {
+      "time": "2026-12-09T19:26+00:00",
+      "kind": "macro",
+      "title": "Szenario: Handelskonflikt / Zölle"
     }
   ]
 }
