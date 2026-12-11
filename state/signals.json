@@ -2,7 +2,7 @@
   "open": [],
   "closed": [],
   "alerts": {
-    "move:BZ=F:down": "2026-12-02T00:20+00:00",
+    "move:BZ=F:down": "2026-12-11T22:24+00:00",
     "scenario:iran": "2026-12-10T06:28+00:00",
     "scenario:russia": "2026-12-10T06:28+00:00",
     "scenario:tariffs": "2026-12-09T19:26+00:00",
@@ -514,6 +514,11 @@
       "time": "2026-12-10T21:20+00:00",
       "kind": "macro",
       "title": "US-Dollar-Index +1.0% an einem Tag"
+    },
+    {
+      "time": "2026-12-11T22:24+00:00",
+      "kind": "macro",
+      "title": "Brent-Öl -8.3% an einem Tag"
     }
   ]
 }
