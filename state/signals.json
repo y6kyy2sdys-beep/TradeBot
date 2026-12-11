@@ -20,7 +20,7 @@
     "scenario:opec": "2026-11-29T17:46+00:00",
     "move:HG=F:up": "2026-11-29T07:21+00:00",
     "move:ZW=F:up": "2026-12-09T02:09+00:00",
-    "scenario:usfiscal": "2026-12-08T05:27+00:00",
+    "scenario:usfiscal": "2026-12-11T23:20+00:00",
     "move:DX-Y.NYB:up": "2026-12-10T21:20+00:00",
     "depot:52d278101887abd1": "2026-12-11T10:57+00:00"
   },
@@ -519,6 +519,11 @@
       "time": "2026-12-11T22:24+00:00",
       "kind": "macro",
       "title": "Brent-Öl -8.3% an einem Tag"
+    },
+    {
+      "time": "2026-12-11T23:20+00:00",
+      "kind": "macro",
+      "title": "Szenario: US-Haushalt / Shutdown / Schuldenobergrenze"
     }
   ]
 }
