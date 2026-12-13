@@ -5,7 +5,7 @@
     "move:BZ=F:down": "2026-12-11T22:24+00:00",
     "scenario:iran": "2026-12-10T06:28+00:00",
     "scenario:russia": "2026-12-10T06:28+00:00",
-    "scenario:tariffs": "2026-12-09T19:26+00:00",
+    "scenario:tariffs": "2026-12-13T01:11+00:00",
     "move:TTF=F:down": "2026-11-03T13:03+00:00",
     "scenario:fed": "2026-12-10T06:28+00:00",
     "move:GC=F:up": "2026-11-29T07:21+00:00",
@@ -25,11 +25,6 @@
     "depot:52d278101887abd1": "2026-12-11T10:57+00:00"
   },
   "alert_log": [
-    {
-      "time": "2026-11-03T10:28+00:00",
-      "kind": "macro",
-      "title": "Szenario: Eskalation Nahost / Iran"
-    },
     {
       "time": "2026-11-03T10:28+00:00",
       "kind": "macro",
@@ -524,6 +519,11 @@
       "time": "2026-12-11T23:20+00:00",
       "kind": "macro",
       "title": "Szenario: US-Haushalt / Shutdown / Schuldenobergrenze"
+    },
+    {
+      "time": "2026-12-13T01:11+00:00",
+      "kind": "macro",
+      "title": "Szenario: Handelskonflikt / Zölle"
     }
   ]
 }
