@@ -11,7 +11,7 @@
     "move:GC=F:up": "2026-11-29T07:21+00:00",
     "scenario:taiwan": "2026-12-16T07:48+00:00",
     "warn:vix": "2026-12-16T01:32+00:00",
-    "move:BZ=F:up": "2026-11-05T21:28+00:00",
+    "move:BZ=F:up": "2026-12-18T11:37+00:00",
     "move:NG=F:up": "2026-12-10T21:20+00:00",
     "move:TTF=F:up": "2026-11-12T21:50+00:00",
     "warn:spx_trend": "2026-12-15T13:02+00:00",
@@ -25,11 +25,6 @@
     "depot:52d278101887abd1": "2026-12-18T00:47+00:00"
   },
   "alert_log": [
-    {
-      "time": "2026-11-09T14:21+00:00",
-      "kind": "macro",
-      "title": "Szenario: Russland / Ukraine / NATO"
-    },
     {
       "time": "2026-11-09T14:21+00:00",
       "kind": "macro",
@@ -524,6 +519,11 @@
       "time": "2026-12-17T22:46+00:00",
       "kind": "macro",
       "title": "Kupfer +5.1% an einem Tag"
+    },
+    {
+      "time": "2026-12-18T11:37+00:00",
+      "kind": "macro",
+      "title": "Brent-Öl +4.0% an einem Tag"
     }
   ]
 }
