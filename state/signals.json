@@ -14,7 +14,7 @@
     "move:BZ=F:up": "2026-12-18T11:37+00:00",
     "move:NG=F:up": "2026-12-10T21:20+00:00",
     "move:TTF=F:up": "2026-11-12T21:50+00:00",
-    "warn:spx_trend": "2026-12-15T13:02+00:00",
+    "warn:spx_trend": "2026-12-20T15:15+00:00",
     "move:HG=F:down": "2026-11-25T16:02+00:00",
     "warn:spx_dd": "2026-12-14T23:25+00:00",
     "scenario:opec": "2026-11-29T17:46+00:00",
@@ -25,11 +25,6 @@
     "depot:52d278101887abd1": "2026-12-18T00:47+00:00"
   },
   "alert_log": [
-    {
-      "time": "2026-11-12T13:59+00:00",
-      "kind": "macro",
-      "title": "Szenario: Spannungen China / Taiwan"
-    },
     {
       "time": "2026-11-12T15:06+00:00",
       "kind": "macro",
@@ -524,6 +519,11 @@
       "time": "2026-12-20T04:55+00:00",
       "kind": "macro",
       "title": "Szenario: Zinsentscheid / Notenbank"
+    },
+    {
+      "time": "2026-12-20T15:15+00:00",
+      "kind": "warning",
+      "title": "S&P 500 unter seiner 200-Tage-Linie"
     }
   ]
 }
