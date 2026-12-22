@@ -5,7 +5,7 @@
     "move:BZ=F:down": "2026-12-14T07:10+00:00",
     "scenario:iran": "2026-12-20T04:55+00:00",
     "scenario:russia": "2026-12-20T04:55+00:00",
-    "scenario:tariffs": "2026-12-19T05:04+00:00",
+    "scenario:tariffs": "2026-12-22T12:57+00:00",
     "move:TTF=F:down": "2026-11-03T13:03+00:00",
     "scenario:fed": "2026-12-20T04:55+00:00",
     "move:GC=F:up": "2026-11-29T07:21+00:00",
@@ -25,11 +25,6 @@
     "depot:52d278101887abd1": "2026-12-18T00:47+00:00"
   },
   "alert_log": [
-    {
-      "time": "2026-11-12T15:06+00:00",
-      "kind": "macro",
-      "title": "Szenario: Eskalation Nahost / Iran"
-    },
     {
       "time": "2026-11-12T15:06+00:00",
       "kind": "macro",
@@ -524,6 +519,11 @@
       "time": "2026-12-20T15:15+00:00",
       "kind": "warning",
       "title": "S&P 500 unter seiner 200-Tage-Linie"
+    },
+    {
+      "time": "2026-12-22T12:57+00:00",
+      "kind": "macro",
+      "title": "Szenario: Handelskonflikt / Zölle"
     }
   ]
 }
