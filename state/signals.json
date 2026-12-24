@@ -1,5 +1,19 @@
 {
-  "open": [],
+  "open": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "currency": "USD",
+      "strategy": "macd",
+      "signal_date": "2026-12-24",
+      "ref_close": 345.67,
+      "target": 358.9276,
+      "stop": 332.4124,
+      "max_days": 10,
+      "backtest_hit": 0.714,
+      "backtest_trades": 14
+    }
+  ],
   "closed": [],
   "alerts": {
     "move:BZ=F:down": "2026-12-23T21:37+00:00",
@@ -22,14 +36,10 @@
     "move:ZW=F:up": "2026-12-14T23:25+00:00",
     "scenario:usfiscal": "2026-12-11T23:20+00:00",
     "move:DX-Y.NYB:up": "2026-12-10T21:20+00:00",
-    "depot:52d278101887abd1": "2026-12-18T00:47+00:00"
+    "depot:52d278101887abd1": "2026-12-18T00:47+00:00",
+    "swing:AAPL": "2026-12-24T21:36+00:00"
   },
   "alert_log": [
-    {
-      "time": "2026-11-15T16:20+00:00",
-      "kind": "macro",
-      "title": "Szenario: Eskalation Nahost / Iran"
-    },
     {
       "time": "2026-11-15T16:20+00:00",
       "kind": "macro",
@@ -524,6 +534,11 @@
       "time": "2026-12-23T21:37+00:00",
       "kind": "macro",
       "title": "Szenario: Zinsentscheid / Notenbank"
+    },
+    {
+      "time": "2026-12-24T21:36+00:00",
+      "kind": "signal",
+      "title": "Swing-Signal Apple Inc. (AAPL)"
     }
   ]
 }
