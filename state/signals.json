@@ -19,11 +19,11 @@
     "move:BZ=F:down": "2026-12-23T21:37+00:00",
     "scenario:iran": "2026-12-26T15:42+00:00",
     "scenario:russia": "2026-12-26T15:42+00:00",
-    "scenario:tariffs": "2026-12-25T13:37+00:00",
+    "scenario:tariffs": "2026-12-28T14:50+00:00",
     "move:TTF=F:down": "2026-11-03T13:03+00:00",
     "scenario:fed": "2026-12-27T00:42+00:00",
     "move:GC=F:up": "2026-11-29T07:21+00:00",
-    "scenario:taiwan": "2026-12-16T07:48+00:00",
+    "scenario:taiwan": "2026-12-28T14:50+00:00",
     "warn:vix": "2026-12-16T01:32+00:00",
     "move:BZ=F:up": "2026-12-18T11:37+00:00",
     "move:NG=F:up": "2026-12-10T21:20+00:00",
@@ -40,16 +40,6 @@
     "swing:AAPL": "2026-12-24T21:36+00:00"
   },
   "alert_log": [
-    {
-      "time": "2026-11-17T03:59+00:00",
-      "kind": "macro",
-      "title": "Szenario: Spannungen China / Taiwan"
-    },
-    {
-      "time": "2026-11-17T23:30+00:00",
-      "kind": "warning",
-      "title": "Angstindex VIX erhöht: 25.5"
-    },
     {
       "time": "2026-11-17T23:30+00:00",
       "kind": "warning",
@@ -539,6 +529,16 @@
       "time": "2026-12-27T00:42+00:00",
       "kind": "macro",
       "title": "Szenario: Zinsentscheid / Notenbank"
+    },
+    {
+      "time": "2026-12-28T14:50+00:00",
+      "kind": "macro",
+      "title": "Szenario: Spannungen China / Taiwan"
+    },
+    {
+      "time": "2026-12-28T14:50+00:00",
+      "kind": "macro",
+      "title": "Szenario: Handelskonflikt / Zölle"
     }
   ]
 }
