@@ -21,7 +21,7 @@
     "scenario:russia": "2026-12-29T15:55+00:00",
     "scenario:tariffs": "2026-12-28T14:50+00:00",
     "move:TTF=F:down": "2026-11-03T13:03+00:00",
-    "scenario:fed": "2026-12-27T00:42+00:00",
+    "scenario:fed": "2026-12-30T01:56+00:00",
     "move:GC=F:up": "2026-11-29T07:21+00:00",
     "scenario:taiwan": "2026-12-28T14:50+00:00",
     "warn:vix": "2026-12-16T01:32+00:00",
@@ -40,11 +40,6 @@
     "swing:AAPL": "2026-12-24T21:36+00:00"
   },
   "alert_log": [
-    {
-      "time": "2026-11-18T22:56+00:00",
-      "kind": "macro",
-      "title": "Kupfer -5.2% an einem Tag"
-    },
     {
       "time": "2026-11-19T23:15+00:00",
       "kind": "macro",
@@ -539,6 +534,11 @@
       "time": "2026-12-29T21:49+00:00",
       "kind": "warning",
       "title": "S&P 500 unter seiner 200-Tage-Linie"
+    },
+    {
+      "time": "2026-12-30T01:56+00:00",
+      "kind": "macro",
+      "title": "Szenario: Zinsentscheid / Notenbank"
     }
   ]
 }
