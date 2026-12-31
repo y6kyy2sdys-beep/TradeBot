@@ -32,7 +32,7 @@
     "move:HG=F:down": "2026-11-25T16:02+00:00",
     "warn:spx_dd": "2026-12-14T23:25+00:00",
     "scenario:opec": "2026-11-29T17:46+00:00",
-    "move:HG=F:up": "2026-12-17T22:46+00:00",
+    "move:HG=F:up": "2026-12-31T21:21+00:00",
     "move:ZW=F:up": "2026-12-14T23:25+00:00",
     "scenario:usfiscal": "2026-12-11T23:20+00:00",
     "move:DX-Y.NYB:up": "2026-12-10T21:20+00:00",
@@ -40,11 +40,6 @@
     "swing:AAPL": "2026-12-24T21:36+00:00"
   },
   "alert_log": [
-    {
-      "time": "2026-11-20T14:21+00:00",
-      "kind": "macro",
-      "title": "Szenario: Spannungen China / Taiwan"
-    },
     {
       "time": "2026-11-20T22:39+00:00",
       "kind": "warning",
@@ -539,6 +534,11 @@
       "time": "2026-12-31T15:38+00:00",
       "kind": "macro",
       "title": "Szenario: Handelskonflikt / Zölle"
+    },
+    {
+      "time": "2026-12-31T21:21+00:00",
+      "kind": "macro",
+      "title": "Kupfer +10.8% an einem Tag"
     }
   ]
 }
