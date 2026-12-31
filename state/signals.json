@@ -19,7 +19,7 @@
     "move:BZ=F:down": "2026-12-30T02:40+00:00",
     "scenario:iran": "2026-12-29T15:55+00:00",
     "scenario:russia": "2026-12-29T15:55+00:00",
-    "scenario:tariffs": "2026-12-28T14:50+00:00",
+    "scenario:tariffs": "2026-12-31T15:38+00:00",
     "move:TTF=F:down": "2026-11-03T13:03+00:00",
     "scenario:fed": "2026-12-30T01:56+00:00",
     "move:GC=F:up": "2026-11-29T07:21+00:00",
@@ -40,11 +40,6 @@
     "swing:AAPL": "2026-12-24T21:36+00:00"
   },
   "alert_log": [
-    {
-      "time": "2026-11-20T02:25+00:00",
-      "kind": "macro",
-      "title": "Szenario: Zinsentscheid / Notenbank"
-    },
     {
       "time": "2026-11-20T14:21+00:00",
       "kind": "macro",
@@ -539,6 +534,11 @@
       "time": "2026-12-30T02:40+00:00",
       "kind": "macro",
       "title": "Brent-Öl -4.2% an einem Tag"
+    },
+    {
+      "time": "2026-12-31T15:38+00:00",
+      "kind": "macro",
+      "title": "Szenario: Handelskonflikt / Zölle"
     }
   ]
 }
